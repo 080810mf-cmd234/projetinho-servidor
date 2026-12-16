@@ -1,0 +1,36 @@
+[
+    {
+        "matricula": "2026001",
+        "senha": "123456",
+        "nome": "Maria Fonseca",
+        "curso": "Treino A",
+        "modulo": 4,
+        "treinos": [
+            {
+                "nome": "LegPress45°",
+                "nota1": 3,
+                "nota2": 13,
+                "faltas": 2.00
+            },
+            {
+                "nome": "Extensora",
+                "nota1": 4,
+                "nota2": 12,
+                "faltas": 2.00
+            },
+            {
+                "nome": "Agachamento Smith",
+                "nota1": 3,
+                "nota2": 15,
+                "faltas": 2.00
+            },
+            {
+                "nome": "Afundo",
+                "nota1": 3,
+                "nota2": 12,
+                "faltas": 2.00
+            }
+        ]
+    }
+    
+]

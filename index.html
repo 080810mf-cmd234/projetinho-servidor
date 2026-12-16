@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Academia WeGYM</title>
+  <link rel="stylesheet" href="/estilo.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main class="cartao login">
+    <p class="etiqueta"></p>
+    <h1>Academia WeGYM</h1>
+    <p>Sua Evolução começa aqui!</p>
+    <form action="/login" method="POST">
+      <label for="matricula">Matrícula</label>
+      <input id="matricula" name="matricula" required>
+      <label for="senha">Senha</label>
+      <input id="senha" name="senha" type="password" required>
+      <button type="submit">Acessar seu treino</button>
+    </form>
+    <p id="mensagem" role="status"></p>
+  </main>
+</body>
+</html>

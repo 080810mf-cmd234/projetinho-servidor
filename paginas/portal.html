@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seus Treinos</title>
+  <link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+  <main class="cartao">
+    <p class="etiqueta">Academia WeGMy- Sua Evolução começa aqui!</p>
+    <h1>Olá, {{NOME}}!</h1>
+    <p>{{CURSO}} · Módulo {{MODULO}} · Matrícula {{MATRICULA}}</p>
+    <section class="resumo">
+      <div class="indicador">Validade<strong>{{MEDIA}}</strong></div>
+      <div class="indicador">Exercicio<strong>{{TOTAL}}</strong></div>
+      <div class="indicador">Agendamentos concluídos:<strong>{{FALTAS}}</strong></div>
+    </section>
+    <h2>Seus Treinos</h2>
+    <div class="tabela">
+      <table>
+        <thead><tr><th>Treinos</th><th>Serie</th><th>Repetição</th><th>Pesos</th><th>Descanso</th></tr></thead>
+        <tbody>{{TREINOS}}</tbody>
+      </table>
+    </div>
+    <a class="botao" href="/">Voltar ao login</a>
+  </main>
+</body>
+</html>
